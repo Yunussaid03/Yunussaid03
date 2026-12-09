@@ -36,8 +36,8 @@
 
 ### ⚡ `whoami` — System Telemetry
 
-<pre><code><b>engineer:</b> Yunus Said Khaidum
-<b>education:</b> B.Sc. Computer Science &amp; Technology @ Xiamen University Malaysia (Final Year)
+<pre><code><b>engineer:</b> Yunus Said 
+<b>education:</b> B.Sc. Computer Science &amp; Technology 
 <b>location:</b> Kuala Lumpur / Sepang, Malaysia 🇲🇾
 <b>portfolio:</b> https://yunus-yunussaid2704-3180s-projects.vercel.app/
 <b>languages:</b> [English, Arabic, Swahili, Hindi]
